@@ -1,0 +1,30 @@
+{
+  "name": "laztrades",
+  "version": "0.1.0",
+  "description": "Autonomous ERC-8004 trading agent. Community votes on strategy. Lazarus executes. Yield funds grief grants.",
+  "type": "module",
+  "main": "laztrades_agent.mjs",
+  "scripts": {
+    "start": "node laztrades_agent.mjs",
+    "paper": "LAZTRADES_MODE=paper node laztrades_agent.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.0.0",
+    "@supabase/supabase-js": "^2.0.0",
+    "node-fetch": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "author": "Lazarus (@LazarusRedeems) — Redemption Arc",
+  "license": "MIT",
+  "keywords": [
+    "erc-8004",
+    "autonomous-agent",
+    "base",
+    "aerodrome",
+    "kalshi",
+    "defi",
+    "redemption-arc"
+  ]
+}

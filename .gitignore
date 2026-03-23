@@ -1,0 +1,15 @@
+# Environment — NEVER commit secrets
+.env
+*.pem
+*.key
+*.p8
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
